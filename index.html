@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>NØCTIS — La oscuridad también tiene estilo.</title>
+<meta name="description" content="NØCTIS. Fundas personalizadas de identidad. Anime, minimalismo y oscuridad elegante para tu teléfono.">
+
+<!-- Fuentes -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Estilos -->
+<link rel="stylesheet" href="tailwind-compiled.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== LOADER ===================== -->
+<div class="loader" id="loader">
+  <div class="loader__mark" id="loaderMark">NØCTIS</div>
+  <div class="loader__bar"></div>
+</div>
+
+<div class="grain"></div>
+<div class="ambient">
+  <div class="ambient__orb ambient__orb--1"></div>
+  <div class="ambient__orb ambient__orb--2"></div>
+  <div class="ambient__orb ambient__orb--3"></div>
+</div>
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">NØ<span>CTIS</span></a>
+    <nav class="nav__links">
+      <a href="#colecciones">Colecciones</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#galeria">Comunidad</a>
+      <a href="#merch">Merch</a>
+      <a href="#filosofia">Filosofía</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#personalizar" class="nav__cta magnetic">Personalizar</a>
+      <button class="nav__burger" id="burger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#colecciones">Colecciones</a>
+  <a href="#proceso">Proceso</a>
+  <a href="#galeria">Comunidad</a>
+  <a href="#merch">Merch</a>
+  <a href="#filosofia">Filosofía</a>
+  <a href="#personalizar" class="btn btn--primary mt-6">Personalizar mi funda</a>
+</div>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="container hero__grid">
+    <div>
+      <span class="eyebrow">Identidad · Argentina · 2026</span>
+      <h1 class="hero__title">La oscuridad<br>también tiene <em>estilo.</em></h1>
+      <p class="hero__sub">NØCTIS diseña fundas que no protegen tu teléfono: lo convierten en un manifiesto. Anime, minimalismo y oscuridad, hechos a tu medida.</p>
+      <div class="hero__cta-row">
+        <a href="#personalizar" class="btn btn--primary magnetic">Crear mi funda</a>
+        <a href="#colecciones" class="btn btn--ghost magnetic">Ver colecciones</a>
+      </div>
+      <div class="hero__meta">
+        <div><p>6</p><p>Marcas compatibles</p></div>
+        <div><p>100%</p><p>Diseño a medida</p></div>
+        <div><p>24h</p><p>Aprobación de diseño</p></div>
+      </div>
+    </div>
+
+    <div class="orbit-stage reveal">
+      <div class="orbit-ring orbit-ring--outer"></div>
+      <div class="orbit-ring"></div>
+      <div class="orbit-ring orbit-ring--inner"></div>
+      <div class="orbit-case">
+        <div class="orbit-case__glyph"></div>
+      </div>
+      <span class="orbit-tag orbit-tag--1">Anime Glow</span>
+      <span class="orbit-tag orbit-tag--2">Minimal Dark</span>
+      <span class="orbit-tag orbit-tag--3">Exclusivas</span>
+      <span class="orbit-tag orbit-tag--4">A tu medida</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MARCAS COMPATIBLES ===================== -->
+<section class="brands">
+  <div class="container">
+    <p class="brands__label">Compatible con tu teléfono, sea cual sea</p>
+    <div class="brand-grid">
+      <div class="brand-card reveal">Apple</div>
+      <div class="brand-card reveal">Samsung</div>
+      <div class="brand-card reveal">Xiaomi</div>
+      <div class="brand-card reveal">Motorola</div>
+      <div class="brand-card reveal">Tecno</div>
+      <div class="brand-card reveal">Infinix</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COLECCIONES ===================== -->
+<section id="colecciones">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Colecciones</span>
+      <h2 class="section-title">Cuatro formas de<br>llevar tu identidad.</h2>
+      <p class="section-sub">Cada colección nace de un estado de ánimo distinto. Elegí el tuyo, o combinalos todos.</p>
+    </div>
+    <div class="collection-grid">
+      <article class="collection-item collection-item--a reveal">
+        <span class="eyebrow">01 — Más pedida</span>
+        <h3>Anime Glow</h3>
+        <p>Arte de alta calidad con acabados que brillan bajo cualquier luz.</p>
+      </article>
+      <article class="collection-item collection-item--b reveal">
+        <span class="eyebrow">02</span>
+        <h3>Minimal Dark</h3>
+        <p>Formas puras, negro profundo, cero ruido visual.</p>
+      </article>
+      <article class="collection-item collection-item--c reveal">
+        <span class="eyebrow">03</span>
+        <h3>Exclusivas</h3>
+        <p>Ediciones limitadas, numeradas, irrepetibles.</p>
+      </article>
+      <article class="collection-item collection-item--d reveal">
+        <span class="eyebrow">04 — La favorita</span>
+        <h3>Personalizadas</h3>
+        <p>Subí tu propia imagen y la transformamos en una pieza única, diseñada para vos.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SHOWCASE INTERACTIVO ===================== -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Showcase</span>
+      <h2 class="section-title">Un objeto,<br>tres detalles.</h2>
+    </div>
+    <div class="showcase reveal">
+      <div class="showcase-stage" id="showcaseStage">
+        <div class="showcase-case"></div>
+      </div>
+      <div class="showcase-detail">
+        <div class="showcase-detail__item is-active" data-detail="material">
+          <h4>Material grado premium</h4>
+          <p>Policarbonato + TPU de borde suave, resistente a caídas de hasta 1.8m.</p>
+        </div>
+        <div class="showcase-detail__item" data-detail="impresion">
+          <h4>Impresión UV de alta fidelidad</h4>
+          <p>Color profundo y nítido que no se desvanece con el uso diario.</p>
+        </div>
+        <div class="showcase-detail__item" data-detail="acabado">
+          <h4>Acabado mate anti-huellas</h4>
+          <p>Textura suave al tacto, sin brillos ni marcas de dedos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESO ===================== -->
+<section id="proceso">
+  <div class="container">
+    <div class="section-head reveal text-center mx-auto">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2 class="section-title">De tu idea a tu funda,<br>en cinco pasos.</h2>
+    </div>
+    <div class="timeline mt-12">
+      <div class="timeline__line"></div>
+
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <span class="timeline__num">01</span>
+        <h3>Subí tu imagen</h3>
+        <p>Compartinos la foto, arte o referencia que querés llevar con vos.</p>
+      </div>
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <span class="timeline__num">02</span>
+        <h3>Diseñamos</h3>
+        <p>Nuestro equipo adapta tu idea al formato exacto de tu modelo de teléfono.</p>
+      </div>
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <span class="timeline__num">03</span>
+        <h3>Aprobás</h3>
+        <p>Te mostramos una vista previa real antes de producir nada.</p>
+      </div>
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <span class="timeline__num">04</span>
+        <h3>Fabricamos</h3>
+        <p>Impresión UV y ensamblado artesanal, pieza por pieza.</p>
+      </div>
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <span class="timeline__num">05</span>
+        <h3>Enviamos</h3>
+        <p>Tu funda llega a la puerta de tu casa, lista para usar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALERÍA SOCIAL ===================== -->
+<section id="galeria">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Comunidad</span>
+      <h2 class="section-title">Llevado por gente real.</h2>
+      <p class="section-sub">Nuestra comunidad comparte su NØCTIS todos los días. Esto es lo que crean.</p>
+    </div>
+    <div class="masonry reveal">
+      <div class="masonry-item" style="--r:150%"><div class="masonry-item__inner"><span>@juli.dev</span></div></div>
+      <div class="masonry-item" style="--r:110%"><div class="masonry-item__inner"><span>@renzo.k</span></div></div>
+      <div class="masonry-item" style="--r:135%"><div class="masonry-item__inner"><span>@mora.static</span></div></div>
+      <div class="masonry-item" style="--r:95%"><div class="masonry-item__inner"><span>@nico_ff</span></div></div>
+      <div class="masonry-item" style="--r:120%"><div class="masonry-item__inner"><span>@valen.exe</span></div></div>
+      <div class="masonry-item" style="--r:145%"><div class="masonry-item__inner"><span>@brunodark</span></div></div>
+      <div class="masonry-item" style="--r:100%"><div class="masonry-item__inner"><span>@camii.arts</span></div></div>
+      <div class="masonry-item" style="--r:125%"><div class="masonry-item__inner"><span>@theo.noc</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MERCH ===================== -->
+<section id="merch">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Merch NØCTIS</span>
+      <h2 class="section-title">Más allá de la funda.</h2>
+    </div>
+    <div class="merch-grid">
+      <div class="merch-card reveal">
+        <div class="merch-card__glyph"></div>
+        <div><h4>Hoodie NØCTIS</h4><p>Algodón pesado, corte oversize.</p></div>
+      </div>
+      <div class="merch-card reveal">
+        <div class="merch-card__glyph"></div>
+        <div><h4>Jogger NØCTIS</h4><p>Silueta cómoda, negro absoluto.</p></div>
+      </div>
+      <div class="merch-card reveal">
+        <div class="merch-card__glyph"></div>
+        <div><h4>Sneakers NØCTIS</h4><p>Edición limitada, suela reflectante.</p></div>
+      </div>
+      <div class="merch-card reveal">
+        <div class="merch-card__glyph"></div>
+        <div><h4>Termo NØCTIS</h4><p>Acero inoxidable, doble pared.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FILOSOFÍA ===================== -->
+<section id="filosofia" class="philosophy">
+  <div class="container">
+    <p class="philosophy__quote reveal">NØCTIS nació para quienes <em>crean su propio camino.</em> Para quienes entienden que la oscuridad no es ausencia — es la forma más honesta de la identidad.</p>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIOS ===================== -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Testimonios</span>
+      <h2 class="section-title">Lo que dice nuestra gente.</h2>
+    </div>
+  </div>
+  <div class="marquee-wrap reveal">
+    <div class="marquee-track" id="marqueeTrack">
+      <div class="testimonial-card">
+        <p>"Pedí una funda personalizada y el resultado superó lo que imaginé. Se siente premium de verdad."</p>
+        <div class="testimonial-card__meta"><div class="testimonial-card__avatar"></div><div><strong>Renzo K.</strong><small>Buenos Aires</small></div></div>
+      </div>
+      <div class="testimonial-card">
+        <p>"La colección Anime Glow tiene un acabado que no había visto en ninguna otra marca argentina."</p>
+        <div class="testimonial-card__meta"><div class="testimonial-card__avatar"></div><div><strong>Camila A.</strong><small>Córdoba</small></div></div>
+      </div>
+      <div class="testimonial-card">
+        <p>"El proceso de aprobación antes de fabricar me dio total confianza en el resultado final."</p>
+        <div class="testimonial-card__meta"><div class="testimonial-card__avatar"></div><div><strong>Nico F.</strong><small>Rosario</small></div></div>
+      </div>
+      <div class="testimonial-card">
+        <p>"Se nota que cada detalle está pensado. Desde la caja hasta el mate del material."</p>
+        <div class="testimonial-card__meta"><div class="testimonial-card__avatar"></div><div><strong>Valentina R.</strong><small>Mendoza</small></div></div>
+      </div>
+      <!-- duplicado para loop infinito -->
+      <div class="testimonial-card">
+        <p>"Pedí una funda personalizada y el resultado superó lo que imaginé. Se siente premium de verdad."</p>
+        <div class="testimonial-card__meta"><div class="testimonial-card__avatar"></div><div><strong>Renzo K.</strong><small>Buenos Aires</small></div></div>
+      </div>
+      <div class="testimonial-card">
+        <p>"La colección Anime Glow tiene un acabado que no había visto en ninguna otra marca argentina."</p>
+        <div class="testimonial-card__meta"><div class="testimonial-card__avatar"></div><div><strong>Camila A.</strong><small>Córdoba</small></div></div>
+      </div>
+      <div class="testimonial-card">
+        <p>"El proceso de aprobación antes de fabricar me dio total confianza en el resultado final."</p>
+        <div class="testimonial-card__meta"><div class="testimonial-card__avatar"></div><div><strong>Nico F.</strong><small>Rosario</small></div></div>
+      </div>
+      <div class="testimonial-card">
+        <p>"Se nota que cada detalle está pensado. Desde la caja hasta el mate del material."</p>
+        <div class="testimonial-card__meta"><div class="testimonial-card__avatar"></div><div><strong>Valentina R.</strong><small>Mendoza</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section id="personalizar" class="cta-final">
+  <div class="container">
+    <h2 class="cta-final__logo reveal">NØ<span>CTIS</span></h2>
+    <p class="cta-final__phrase reveal">No llevás una funda. Llevás una identidad.</p>
+    <a href="#" class="btn btn--primary btn--lg magnetic reveal">Diseñar mi funda ahora</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <p class="nav__logo">NØ<span style="color:var(--violet-2)">CTIS</span></p>
+        <p class="mt-4" style="color:var(--muted);font-size:.86rem;max-width:22rem;">Marca premium argentina de identidad personal. Fundas que dicen quién sos.</p>
+      </div>
+      <div>
+        <h5>Mapa del sitio</h5>
+        <ul>
+          <li><a href="#colecciones">Colecciones</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#galeria">Comunidad</a></li>
+          <li><a href="#merch">Merch</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Compañía</h5>
+        <ul>
+          <li><a href="#filosofia">Filosofía</a></li>
+          <li><a href="#">Contacto</a></li>
+          <li><a href="#">Trabajá con nosotros</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#">Términos de servicio</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Envíos y devoluciones</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 NØCTIS. Todos los derechos reservados.</span>
+      <span>Hecho en Argentina, para el mundo.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== LIBRERÍAS (CDN) ===================== -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
